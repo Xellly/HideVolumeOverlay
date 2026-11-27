@@ -58,9 +58,8 @@ To move the exe: double-click it to uninstall, move it, then double-click it in 
 | Action | Effect |
 |---|---|
 | Double-click `HideVolumeOverlay.exe` | **Not running:** install, which hides the overlay and starts with Windows. **Running:** uninstall, which stops, removes from startup and brings the overlay back. Pin it to Start/taskbar for a one-click switch |
-| Double-click `Uninstall.cmd` | Uninstall, whether it's running or not |
 | `-install` | Install and start; never uninstalls (for scripts) |
-| `-uninstall` | Same as `Uninstall.cmd` |
+| `-uninstall` | Uninstall, whether it's running or not (for scripts) |
 
 The only thing it writes is its startup entry under `HKCU\...\CurrentVersion\Run`. Uninstalling leaves nothing behind
 except the exe, which you can then delete.
